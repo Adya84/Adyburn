@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a problem with Adyburn
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Describe the problem below. Reports are public: remove personal information from screenshots, logs and project files. Never test a suspected fault with the laser powered."
+  - type: input
+    id: version
+    attributes:
+      label: Adyburn version
+      description: Copy the installed version from the top bar.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Windows version, laser model and controller
+      placeholder: "Windows 11, TwoTrees TTS-10, GRBL 1.1"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you click, and what settings were selected?
+    validations:
+      required: true
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: Expected and actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Error message and optional screenshots or files
+      description: Paste the exact error. Attach a project, exported G-code or diagnostics only after checking for personal information.
