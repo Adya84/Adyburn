@@ -4,15 +4,15 @@ Windows software for preparing artwork, running laser jobs and saving your teste
 
 > **Beta testers welcome.** Adyburn is still being developed. Please help by testing the workflow, reporting bugs and suggesting useful features. Start with the walkthroughs below and check your machine's compatibility before a physical test.
 
-**[Download the current Windows test pack](https://github.com/Adya84/Adyburn/releases/download/test-channel/Adyburn-Test-Pack.zip)** Â· **[Installation walkthrough](docs/getting-started.md)** Â· **[Report a bug](https://github.com/Adya84/Adyburn/issues/new?template=bug_report.yml)**
+**[Download the current Windows test pack](https://github.com/Adya84/Adyburn/releases/download/test-channel/Adyburn-Test-Pack.zip)** Ã‚· **[Installation walkthrough](docs/getting-started.md)** Ã‚· **[Report a bug](https://github.com/Adya84/Adyburn/issues/new?template=bug_report.yml)**
 
-**[Help test the beta](docs/testing-and-bug-reports.md)** Â· **[Request a feature or laser support](https://github.com/Adya84/Adyburn/issues/new?template=feature_request.yml)** Â· **[Donate via PayPal](https://paypal.me/graffidoodle)**
+**[Help test the beta](docs/testing-and-bug-reports.md)** Ã‚· **[Request a feature or laser support](https://github.com/Adya84/Adyburn/issues/new?template=feature_request.yml)** Ã‚· **[Donate via PayPal](https://paypal.me/graffidoodle)**
 
 This repository hosts Adyburn's test downloads, user guides and issue tracker. Check the [compatibility guide](docs/compatibility.md) before connecting: support for every make/model or every LightBurn controller family is not complete.
 
-![Adyburn 0.5.2 editor with drawing tools, laser controls and the design-size inspector](docs/images/adyburn-editor.png)
+![Adyburn 0.5.3 editor with drawing tools, laser controls and the design-size inspector](docs/images/adyburn-editor.png)
 
-*Example project in Adyburn 0.5.2; no laser is connected in this screenshot.*
+*Example project in Adyburn 0.5.3; no laser is connected in this screenshot.*
 
 ## Download and install
 
@@ -24,7 +24,7 @@ This repository hosts Adyburn's test downloads, user guides and issue tracker. C
 
 The pack includes instructions, sample designs, a test checklist and separate optional drivers. Use the release ZIP or installer, not GitHub's **Source code** downloads or **Code > Download ZIP**.
 
-[Download choices and fixed version links](docs/downloads.md) Â· [All test releases and notes](https://github.com/Adya84/Adyburn/releases)
+[Download choices and fixed version links](docs/downloads.md) Ã‚· [All test releases and notes](https://github.com/Adya84/Adyburn/releases)
 
 ## Walkthroughs
 
@@ -34,12 +34,13 @@ The pack includes instructions, sample designs, a test checklist and separate op
 | [Laser setup](docs/laser-setup.md) | TTS-10, LP5, custom beds, USB, TCP and experimental Smoothieware |
 | [Your first project](docs/first-project.md) | Import, resize, layers, preview, positioning and engraving |
 | [Materials and updates](docs/materials-and-updates.md) | Save Slate/Wood settings, reuse presets and manage updates |
+| [Centre-dot preview](docs/centre-preview.md) | Move to the design centre and control the low-power diode aiming beam |
 | [Compatibility](docs/compatibility.md) | Available adapters, restrictions and unfinished support |
 | [Troubleshooting](docs/troubleshooting.md) | Connection, firing, Hold/Alarm, positioning and installation problems |
 | [Testing and bug reports](docs/testing-and-bug-reports.md) | A test checklist and how to submit useful evidence |
 | [Recent changes](docs/changelog.md) | Changes in recent test builds |
 
-These guides describe **0.5.2**. The current-test download can advance to a newer build; check its release notes and the version in the app's top bar.
+These guides describe **0.5.3**. The current-test download can advance to a newer build; check its release notes and the version in the app's top bar.
 
 ## Features
 
@@ -52,7 +53,7 @@ These guides describe **0.5.2**. The current-test download can advance to a newe
 - See elapsed job time and return to the first engraving point after successful completion.
 - Check for signed test updates inside Adyburn.
 
-**Preview** shows planned paths on screen. The requested physical centre-dot preview is still pending.
+**Preview** shows planned paths on screen. **[Centre preview](docs/centre-preview.md)** moves to selected artwork (or the whole design) and enables a separate low-power dot on supported diode GRBL setups. Use **Stop preview** to switch it off.
 
 ## Laser support
 

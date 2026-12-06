@@ -1,6 +1,6 @@
 # Troubleshooting
 
-[Back to Adyburn](../README.md) Â· [Report a bug](https://github.com/Adya84/Adyburn/issues/new?template=bug_report.yml)
+[Back to Adyburn](../README.md) Ã‚· [Report a bug](https://github.com/Adya84/Adyburn/issues/new?template=bug_report.yml)
 
 ## No USB port appears
 
@@ -35,7 +35,7 @@ Resolve an Alarm's cause before clearing it. On Smoothieware, initial Alarm defe
 
 Check bed dimensions, output origin and the current project's embedded settings. Confirm homing and work origin; use **Set XY zero** where appropriate. Use a small movement-only test before any powered run.
 
-**Center on bed** changes artwork placement. Physical centre-dot preview is not implemented in 0.5.1/0.5.2. Successful-job return goes to the **first engraving point**, not machine home.
+**Center on bed** changes artwork placement. [Centre-dot preview](centre-preview.md) is a separate, restricted diode-GRBL feature in 0.5.3. Successful-job return goes to the **first engraving point**, not machine home.
 
 ## No automatic return
 

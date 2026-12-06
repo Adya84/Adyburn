@@ -1,6 +1,6 @@
 # Your first project
 
-[Back to Adyburn](../README.md) Â· [Laser setup](laser-setup.md)
+[Back to Adyburn](../README.md) Ã‚· [Laser setup](laser-setup.md)
 
 ## 1. Check your setup
 
@@ -32,7 +32,7 @@ The toolbar **Power %** box and **Apply power** also change layer power. With ar
 
 Click **Preview** to see planned paths on screen. Click **Estimate job** for approximate motion time. Acceleration, controller overhead and return travel can add time.
 
-Physical centre-dot preview is not present in 0.5.1/0.5.2.
+For supported diode GRBL profiles, use the separate [Centre-dot preview guide](centre-preview.md). It intentionally enables a low-power beam independently of the job movement-only setting.
 
 ## 6. Test positioning with power off
 

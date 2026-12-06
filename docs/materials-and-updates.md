@@ -41,7 +41,7 @@ The **Notify me about new updates (startup and hourly)** checkbox controls autom
 
 **Get Slate Studio** opens the companion application's download in your browser; it does not install it automatically. Prepare a photo there, export an image and import it into Adyburn.
 
-[Slate Studio releases](https://github.com/Adya84/slate-studio/releases) Â· [Adyburn release notes](https://github.com/Adya84/Adyburn/releases)
+[Slate Studio releases](https://github.com/Adya84/slate-studio/releases) · [Adyburn release notes](https://github.com/Adya84/Adyburn/releases)
 
 ## Donate
 

@@ -5,6 +5,9 @@
 | Download | Use it for |
 | --- | --- |
 | [Current Windows test pack ZIP](https://github.com/Adya84/Adyburn/releases/download/test-channel/Adyburn-Test-Pack.zip) | Recommended: installer, instructions, samples, checklist and separate optional drivers |
+| [Adyburn 0.5.3 test pack ZIP](https://github.com/Adya84/Adyburn/releases/download/v0.5.3-test.1/Adyburn-Test-Pack-0.5.3.zip) | Centre-dot preview for diode GRBL and controller-refresh crash fix |
+| [Adyburn 0.5.3 installer](https://github.com/Adya84/Adyburn/releases/download/v0.5.3-test.1/Adyburn-Setup.exe) | Installer only |
+| [0.5.3 release notes](https://github.com/Adya84/Adyburn/releases/tag/v0.5.3-test.1) | Changes and limits |
 | [Adyburn 0.5.2 test pack ZIP](https://github.com/Adya84/Adyburn/releases/download/v0.5.2-test.1/Adyburn-Test-Pack-0.5.2.zip) | Current documented beta, including the larger separate top-right Donate button |
 | [Adyburn 0.5.2 installer](https://github.com/Adya84/Adyburn/releases/download/v0.5.2-test.1/Adyburn-Setup.exe) | Installer only |
 | [0.5.2 release notes](https://github.com/Adya84/Adyburn/releases/tag/v0.5.2-test.1) | Changes and release assets |
@@ -37,4 +40,10 @@ SHA-256 of **Adyburn-Test-Pack-0.5.2.zip**:
 
 ```text
 5b97ec58c922736b76dfa3b1bc954a9631f8af8e62e2bc0d14f556ccbfaa13fb
+```
+
+SHA-256 of **Adyburn-Test-Pack-0.5.3.zip**:
+
+```text
+edbe279373a1d59ec50dfe5035b4f9995d30ed2039758e0a11cd37517b9de3cf
 ```

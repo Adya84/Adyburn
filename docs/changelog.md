@@ -2,6 +2,17 @@
 
 [Back to Adyburn](../README.md) · [All releases](https://github.com/Adya84/Adyburn/releases)
 
+## 0.5.3 — centre-dot preview and refresh crash fix
+
+[Release notes](https://github.com/Adya84/Adyburn/releases/tag/v0.5.3-test.1) · [Centre-preview walkthrough](centre-preview.md)
+
+- Adds Centre preview and Stop preview for confirmed diode lasers on supported GRBL-family profiles.
+- Uses selected/whole design bounds, laser-off travel, fresh Idle and independent low aiming power.
+- Blocks jobs during preview; preserves layer/material/profile settings and prior job elapsed time.
+- Clears diode confirmation on reconnection; faults and travel cancellation halt/reset without replay.
+- Fixes timer refresh crashes with transient missing or unsupported controller profiles, without weakening connection validation.
+- LP5/Smoothieware pointer preview remains unavailable. Host/cable loss can leave the beam on; physical stop controls remain essential.
+
 ## 0.5.2 — prominent donation button
 
 [Release notes and downloads](https://github.com/Adya84/Adyburn/releases/tag/v0.5.2-test.1)

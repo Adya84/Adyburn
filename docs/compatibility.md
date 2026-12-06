@@ -1,8 +1,8 @@
 # Laser compatibility
 
-[Back to Adyburn](../README.md) Â· [Setup walkthrough](laser-setup.md)
+[Back to Adyburn](../README.md) Ã‚· [Setup walkthrough](laser-setup.md)
 
-This page describes **0.5.2**. Compatibility depends on the exact controller, firmware, connection and configuration, not just a brand name.
+This page describes **0.5.3**. Compatibility depends on the exact controller, firmware, connection and configuration, not just a brand name.
 
 An implemented adapter exists in the software. Simulator/regression checks do not establish that every physical model or firmware works. Record the exact model and firmware when testing.
 
@@ -29,9 +29,11 @@ A particular model may offer a genuinely compatible generic GRBL interface, but 
 
 ## Other pending features
 
-- Physical centre-dot preview.
+- Centre-dot preview on LP5/Smoothieware and other non-GRBL adapters.
 - Universal make/model coverage.
 - LP5 rotary and slide extensions.
 - Real-controller validation for new experimental adapters.
 
 Do not use an unsupported controller through an unrelated profile. If uncertain, [report your model/controller details](https://github.com/Adya84/Adyburn/issues/new?template=bug_report.yml) or [request support](https://github.com/Adya84/Adyburn/issues/new?template=feature_request.yml).
+
+[Centre-dot preview](centre-preview.md) is available for explicitly confirmed diode lasers on the supported GRBL-family profiles. It is not a CO2/fibre aiming mode.
