@@ -1,0 +1,39 @@
+name: Feature or laser support request
+description: Suggest an improvement or request support for a specific laser/controller
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve the Adyburn beta. Search existing issues first. Requests are public; remove personal information. A request does not guarantee a delivery date or hardware compatibility."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: Describe the problem or task this feature would help with.
+    validations:
+      required: true
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: How should it work?
+      description: Describe the steps or behavior you would expect.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Adyburn version
+      description: Copy the version from the top bar, if installed.
+  - type: textarea
+    id: machine
+    attributes:
+      label: Laser and controller details, if relevant
+      description: Include exact make/model, controller, firmware, connection and manufacturer documentation links.
+  - type: dropdown
+    id: testing
+    attributes:
+      label: Could you help test a future implementation?
+      options:
+        - "Yes"
+        - "Maybe"
+        - "No"
